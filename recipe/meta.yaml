@@ -4,7 +4,7 @@
 
 package:
   name: r-mote
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 069a3e468beb6ad20029f46246ea11a3d620530da124b7de1796a184e53a21bd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
